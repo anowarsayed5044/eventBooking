@@ -1,0 +1,29 @@
+### Get Stored Events
+GET localhost:3001/events
+
+### Add new Events
+POST localhost:3001/add-event
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3QzLnRlc3QuY29tIiwiZXhwIjoxNzU4OTg4NTY1LCJ1c2VySWQiOjN9.iyJavz9XV7SKxkVZ8MGQ84JrNonx7U1Rob7KkelRL2A
+
+{
+  "Name": "Anniversary Party",
+  "Description": "Celebrate 3rd year Marriage Anniversary",
+  "Location": "Berhampore, West Bengal"
+}
+
+### Fetch an event by ID
+GET localhost:3001/event/1
+
+### Update an Events
+PUT localhost:3001/event/2
+Content-Type: application/json
+
+{
+  "Name": "4th Anniversary Party",
+  "Description": "Celebrate 4th year Marriage Anniversary",
+  "Location": "Berhampore, West Bengal"
+}
+
+### Delete an Event
+DELETE localhost:3001/event/8

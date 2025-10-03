@@ -1,0 +1,17 @@
+### User Signup
+POST localhost:3001/signup
+Content-Type: application/json
+
+{
+  "Email": "test3.test.com",
+  "Password": "test@123"
+}
+
+### User Signin
+POST localhost:3001/login
+Content-Type: application/json
+
+{
+  "Email": "test3.test.com",
+  "Password": "test@123"
+}
